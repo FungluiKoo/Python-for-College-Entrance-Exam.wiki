@@ -21,4 +21,4 @@ Welcome to Pokemon Python! 欢迎来到Python荣耀，代码还有5秒到达考�
 Currently, Zhejiang is the only province in China that sees Technology (including information technology and general engineering technologies) as a subject that can be chosen for the Subject Test part of Gaokao.
 
 # Contents 目录
-Go to <Code> part! It's very clear and short there! 太短了，懒得做目录
+Go to the Code part! It's very clear and short there! 太短了，懒得做目录
